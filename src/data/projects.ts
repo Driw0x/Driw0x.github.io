@@ -88,7 +88,7 @@ export const projects: Project[] = [
     subtitle: "Agent LLM local avec RAG sourcé, MCP et reprise humaine",
 
     description:
-      "Assistant local d'analyse de code Python avec RAG évalué sur corpus internes, mémoire persistante, outils MCP et orchestration LangGraph. Le socle M1–M10 est livré. Le projet est en pause, la piste d'entraînement GRPO restant bloquée.",
+      "Assistant local d'analyse de code Python avec RAG évalué sur corpus internes, mémoire persistante, outils MCP et orchestration LangGraph.",
 
     technologies: [
       "Python",
@@ -106,7 +106,7 @@ export const projects: Project[] = [
 
     documentation: { fr: "main/README.fr.md", "zh-CN": "main/README.zh-CN.md" },
 
-    status: "En pause",
+    status: "Terminé",
 
     featured: true,
   },
@@ -194,7 +194,7 @@ export const projects: Project[] = [
 
     huggingFace: "https://huggingface.co/Driw0x/minimind-rocm-pytorch",
 
-    status: "En développement",
+    status: "En pause",
 
     featured: false,
 

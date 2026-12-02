@@ -22,7 +22,7 @@ const stats = [
   },
   {
     value: "2027",
-    label: "Recherche de stage",
+    label: "Dernière année de master",
     description: "Stage de fin d'études",
   },
 ];

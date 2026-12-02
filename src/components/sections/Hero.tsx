@@ -35,7 +35,7 @@ export default function Hero() {
             </div>
 
             <p className="mt-8 max-w-3xl text-lg leading-8 text-slate-300">
-              {t("Je recherche un stage de fin d'études dans le cadre de mon Master 2 AI2D à Sorbonne Université. Mes trois domaines d'intérêt sont la recherche opérationnelle, l'IA agentique et les systèmes multi-agents. Mes projets les illustrent par la planification et l'allocation sous contraintes, les agents LLM locaux et la simulation multi-agent. Le machine learning appliqué et l'ingénierie des données complètent ce profil.")}
+              {t("Je suis en dernière année de Master AI2D à Sorbonne Université. Mes trois domaines d'intérêt sont la recherche opérationnelle, l'IA agentique et les systèmes multi-agents. Mes projets les illustrent par la planification et l'allocation sous contraintes, les agents LLM locaux et la simulation multi-agent. Le machine learning appliqué et l'ingénierie des données complètent ce profil.")}
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

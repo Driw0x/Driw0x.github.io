@@ -113,8 +113,8 @@ export const zhCN: Record<string, string> = {
   "À la recherche d'un stage de fin d'études": "寻找毕业实习机会",
   "Étudiant en Master 2 AI2D": "AI2D 硕士二年级学生",
   "Sorbonne Université": "索邦大学",
-  "Je recherche un stage de fin d'études dans le cadre de mon Master 2 AI2D à Sorbonne Université. Mes trois domaines d'intérêt sont la recherche opérationnelle, l'IA agentique et les systèmes multi-agents. Mes projets les illustrent par la planification et l'allocation sous contraintes, les agents LLM locaux et la simulation multi-agent. Le machine learning appliqué et l'ingénierie des données complètent ce profil.":
-    "我目前就读于索邦大学 AI2D 硕士二年级，正在寻找毕业实习。我的三个主要兴趣方向是运筹学、智能体 AI 和多智能体系统。相关项目涉及约束条件下的规划与分配、本地大语言模型智能体以及多智能体仿真。应用机器学习和数据工程是我技术背景的补充。",
+  "Je suis en dernière année de Master AI2D à Sorbonne Université. Mes trois domaines d'intérêt sont la recherche opérationnelle, l'IA agentique et les systèmes multi-agents. Mes projets les illustrent par la planification et l'allocation sous contraintes, les agents LLM locaux et la simulation multi-agent. Le machine learning appliqué et l'ingénierie des données complètent ce profil.":
+    "我目前就读于索邦大学 AI2D 硕士。我的三个主要兴趣方向是运筹学、智能体 AI 和多智能体系统。相关项目涉及约束条件下的规划与分配、本地大语言模型智能体以及多智能体仿真。应用机器学习和数据工程是我技术背景的补充。",
   "Voir mes projets": "查看我的项目",
   "Voir mon CV": "查看简历",
   "Me contacter": "联系我",
@@ -126,7 +126,7 @@ export const zhCN: Record<string, string> = {
   "IA, données & algorithmique": "人工智能、数据与算法",
   "Axes du profil": "主要方向",
   "Recherche opérationnelle · IA agentique · Systèmes multi-agents": "运筹学 · 智能体 AI · 多智能体系统",
-  "Recherche de stage": "寻找实习",
+  "Dernière année de master": "硕士学位二年级",
   "Stage de fin d'études": "毕业实习",
   "Compétences et intérêts techniques.": "技能与技术兴趣",
   "Des pratiques en recherche opérationnelle, IA agentique et systèmes multi-agents soutenues par mes projets, complétées par le machine learning et l'ingénierie des données.":
@@ -183,8 +183,8 @@ export const zhCN: Record<string, string> = {
   "Application locale pour rechercher des offres et préparer des CV ATS et lettres de motivation à partir de faits documentés. Elle contrôle les preuves utilisées, conserve la validation humaine et se déploie avec Docker sur poste local ou NAS.":
     "本地求职应用，用于搜索职位，并根据已记录事实准备 ATS 简历和求职信。应用检查所用证据，保留人工确认，并可通过 Docker 部署到本机或 NAS。",
   "Agent LLM local avec RAG sourcé, MCP et reprise humaine": "具备来源引用式 RAG、MCP 与人工接手机制的本地 LLM 智能体",
-  "Assistant local d'analyse de code Python avec RAG évalué sur corpus internes, mémoire persistante, outils MCP et orchestration LangGraph. Le socle M1–M10 est livré. Le projet est en pause, la piste d'entraînement GRPO restant bloquée.":
-    "本地 Python 代码分析助手，采用在内部语料上评估的 RAG，并结合持久记忆、MCP 工具与 LangGraph 编排。M1–M10 基础功能已交付。GRPO 训练方向仍受阻，项目目前暂停。",
+  "Assistant local d'analyse de code Python avec RAG évalué sur corpus internes, mémoire persistante, outils MCP et orchestration LangGraph.":
+    "本地 Python 代码分析助手，采用在内部语料上评估的 RAG，并结合持久记忆、MCP 工具与 LangGraph 编排。",
   "ML expérimental pour l'analyse de comportements suspects": "用于可疑行为分析的实验性机器学习",
   "Outil expérimental d'analyse hors ligne de parties Counter-Strike 2. Il combine télémétrie, cinématique d'aim, signaux d'awareness et modèles temporels pour étudier les comportements suspects, sans constituer un système anti-triche opérationnel.":
     "用于离线分析 Counter-Strike 2 对局的实验工具。它结合遥测、瞄准运动学、态势感知信号和时序模型来研究可疑行为，但不构成可运行的反作弊系统。",
