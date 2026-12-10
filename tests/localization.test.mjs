@@ -92,9 +92,9 @@ test("skill connections reference existing skills and projects, with distinct pu
   }
 });
 
-test("CS2xMBTI exposes only a pending website button", async () => {
+test("CognitionSystem2 exposes only a pending website button", async () => {
   const { projects } = await loadData("projects");
-  const project = projects.find((item) => item.title === "CS2xMBTI");
+  const project = projects.find((item) => item.title === "CognitionSystem2");
   assert.ok(project);
   assert.equal(project.websitePending, true);
   assert.equal(project.github, undefined);
