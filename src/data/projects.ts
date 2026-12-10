@@ -139,7 +139,7 @@ export const projects: Project[] = [
   },
 
   {
-    title: "CS2xMBTI",
+    title: "CognitionSystem2",
 
     subtitle: "Profils déclaratifs et composition d'équipe CS2",
 
