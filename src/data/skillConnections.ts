@@ -11,7 +11,7 @@ export interface Certification {
   expiresOn?: string;
 }
 
-// Issuer links verified from 2026-10-26 to 2026-11-19; exact scopes and dates are kept in the KB register.
+// Issuer links verified from 2026-10-26 to 2026-12-18; exact scopes and dates are kept in the KB register.
 // Exact dates and credential scopes are documented in the Knowledge Base Certifications register.
 export const certifications: Certification[] = [
   {
@@ -169,6 +169,18 @@ export const certifications: Certification[] = [
     url: "https://www.skills.google/public_profiles/f65c1a01-ff4b-4f30-8495-c202b0de8cc4/badges/29767599",
     skillIds: ["data", "training"],
     issuedOn: "2026-11-19",
+  },
+  {
+    id: "github-copilot-gh300",
+    title: "GitHub Copilot (GH-300)",
+    label: "Certification GitHub Copilot",
+    issuer: "GitHub",
+    kind: "Certification",
+    description: "Certification évaluée par l'examen GH-300 : usage responsable de GitHub Copilot, fonctionnalités, données et architecture, prompt engineering et contexte, productivité développeur, confidentialité et exclusions de contenu.",
+    url: "https://learn.microsoft.com/api/credentials/share/en-gb/VictorYE-3151/9C69B690CDCAED93?sharingId=D136A0A5AD165E1E",
+    skillIds: ["agents"],
+    issuedOn: "2026-12-18",
+    expiresOn: "2027-12-19",
   },
   {
     id: "oracle-agentic-ai",
